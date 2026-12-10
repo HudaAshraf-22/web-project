@@ -1,0 +1,541 @@
+:root {
+  --page: #fdfbf7;
+  --sand: #f6efe2;
+  --teal: #0d4b57;
+  --dark-teal: #08323b;
+  --amber: #e0a03f;
+  --text: #14262b;
+  --muted: #647276;
+  --white: #ffffff;
+  --shadow: 0 12px 32px rgba(20, 38, 43, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: 78px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--page);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dark-teal);
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.logo img {
+  height: 36px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #536368;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover,
+.nav-links .current {
+  color: var(--teal);
+}
+
+.login-button {
+  padding: 9px 22px;
+  border: 1px solid var(--teal);
+  border-radius: 30px;
+  color: var(--teal);
+  font-size: 0.9rem;
+}
+
+.login-button:hover {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.hero {
+  min-height: 510px;
+  padding: 72px 8% 60px;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  background-color: var(--dark-teal);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+.hero::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8, 50, 59, 0.91), rgba(8, 50, 59, 0.4));
+  content: "";
+}
+
+.hero-content {
+  width: min(100%, 760px);
+  position: relative;
+  z-index: 1;
+}
+
+.breadcrumb {
+  margin: 0 0 22px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.9rem;
+}
+
+.breadcrumb span {
+  padding: 0 9px;
+  color: var(--amber);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #f0c37f;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+h1 {
+  margin-bottom: 14px;
+  font-size: clamp(3rem, 7vw, 5.4rem);
+  letter-spacing: -2px;
+}
+
+.hero-intro {
+  max-width: 610px;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.1rem;
+}
+
+.country-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fact-box {
+  min-width: 145px;
+  padding: 12px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.fact-box span,
+.fact-box strong {
+  display: block;
+}
+
+.fact-box span {
+  margin-bottom: 2px;
+  color: rgba(255, 255, 255, 0.73);
+  font-size: 0.75rem;
+}
+
+.fact-box strong {
+  font-size: 0.95rem;
+}
+
+.section {
+  padding: 78px 8%;
+}
+
+.section-heading {
+  margin-bottom: 12px;
+  color: var(--dark-teal);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.section-kicker {
+  margin-bottom: 10px;
+  color: #b47a23;
+  font-size: 0.76rem;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.about-section {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.about-copy {
+  max-width: 650px;
+  color: var(--muted);
+}
+
+.about-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stat-card {
+  min-height: 126px;
+  padding: 18px 14px;
+  border-radius: 14px;
+  background: var(--sand);
+  text-align: center;
+}
+
+.stat-card strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--teal);
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+}
+
+.stat-card span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.places-section {
+  background: var(--sand);
+}
+
+.section-intro {
+  margin-bottom: 30px;
+  color: var(--muted);
+}
+
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.place-card,
+.activity-card,
+.season-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.place-image {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  background: #d7d7d7;
+}
+
+.place-info {
+  padding: 22px;
+}
+
+.place-info h3 {
+  margin-bottom: 8px;
+  color: var(--dark-teal);
+  font-size: 1.35rem;
+}
+
+.place-info p {
+  min-height: 48px;
+  margin-bottom: 15px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.location-tag {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #edf4f2;
+  color: var(--teal);
+  font-size: 0.76rem;
+  font-weight: bold;
+}
+
+.activities-section {
+  background: var(--page);
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.activity-card {
+  padding: 22px;
+  border: 1px solid #f0ece4;
+  box-shadow: none;
+}
+
+.activity-icon {
+  margin-bottom: 13px;
+  font-size: 1.7rem;
+}
+
+.activity-card h3 {
+  margin-bottom: 7px;
+  color: var(--dark-teal);
+  font-size: 1.15rem;
+}
+
+.activity-card p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.visit-section {
+  background: var(--sand);
+}
+
+.season-card {
+  padding: 38px;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 44px;
+}
+
+.visit-period {
+  margin: 4px 0 12px;
+  color: var(--teal);
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.visit-description {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.seasons-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 24px;
+}
+
+.season-item {
+  padding-left: 14px;
+  border-left: 3px solid var(--amber);
+}
+
+.season-item strong {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--dark-teal);
+}
+
+.season-item span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.cta-band {
+  padding: 58px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--teal);
+  color: var(--white);
+}
+
+.cta-band h2 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.cta-band p {
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.primary-button {
+  padding: 15px 28px;
+  border-radius: 30px;
+  background: var(--amber);
+  color: var(--dark-teal);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.primary-button:hover {
+  background: #edb45e;
+}
+
+.footer {
+  padding: 35px 8%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+}
+
+.footer p {
+  width: 100%;
+  margin: 0;
+  padding-top: 18px;
+  border-top: 1px solid #eee9df;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .section,
+  .hero,
+  .cta-band {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .activities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .season-card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .logo {
+    font-size: 1.55rem;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-links a {
+    font-size: 0.82rem;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  .section {
+    padding-top: 58px;
+    padding-bottom: 58px;
+  }
+
+  .places-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    min-height: 0;
+  }
+
+  .activities-grid,
+  .seasons-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .season-card {
+    padding: 25px 20px;
+  }
+
+  .cta-band {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
